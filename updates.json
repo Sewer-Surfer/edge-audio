@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "edge-audio-eq-3@personal": {
+      "updates": [
+        {
+          "version": "3.6.0",
+          "update_link": "https://sewer-surfer.github.io/edge-audio/edge.xpi"
+        }
+      ]
+    }
+  }
+}
